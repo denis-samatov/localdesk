@@ -13,6 +13,19 @@ calibrated classification service that runs locally. It is built for routing:
 support tickets, intents, spam, triage queues. In those settings a confident
 wrong answer costs more than asking a human.
 
+<p align="center">
+  <a href="#try-it-in-10-seconds"><img alt="Try two predictions" src="https://img.shields.io/badge/Try%20two%20predictions-0F766E?style=for-the-badge" height="32"></a>
+  <a href="#train-on-your-own-data-5-minutes"><img alt="Train on your own data" src="https://img.shields.io/badge/Train%20on%20your%20own%20data-1D4ED8?style=for-the-badge" height="32"></a>
+  <a href="#results-on-real-public-data"><img alt="Compare CPU results" src="https://img.shields.io/badge/Compare%20CPU%20results-475569?style=for-the-badge" height="32"></a>
+</p>
+
+<details>
+<summary>Evaluate whether abstention helps your queue</summary>
+
+Start with the demo’s ordinary and ambiguous tickets. On your own data, compare accuracy on routed tickets with the share sent to review. Set the thresholds in your [training task](#train-on-your-own-data-5-minutes) and compare the trade-off with the [public-data benchmarks](#results-on-real-public-data).
+
+</details>
+
 - **Abstains instead of guessing.** Every prediction is either `route` or `review`,
   based on calibrated confidence and the margin between the top two labels.
 - **Quality gates before deploy.** A version that misses your accuracy, macro-F1,
