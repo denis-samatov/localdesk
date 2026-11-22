@@ -290,6 +290,10 @@ CPU-модель по умолчанию даёт от 76,5% до 98,9% точн
 категорий отправляет на ручной разбор. Качество на других языках и в других организациях нужно измерять
 отдельно.
 
+## Related project
+
+The [Agent Reliability Platform](https://github.com/denis-samatov/agent-reliability-platform) uses LocalDesk for ticket classification in a workflow with retries, human approvals, and an event log.
+
 ## License
 
 Code and notebooks: [MIT](https://github.com/denis-samatov/localdesk/blob/main/LICENSE). The bundled demo model and benchmarks use
