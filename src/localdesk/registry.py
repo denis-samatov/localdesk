@@ -2,7 +2,6 @@
 
 import gzip
 import json
-import math
 import os
 import re
 import uuid
@@ -45,7 +44,6 @@ def assess_quality(report: dict, gates: dict) -> dict:
             "actual": value,
             "passed": isinstance(value, (int, float))
             and not isinstance(value, bool)
-            and math.isfinite(value)
             and 0 <= value <= 1
             and (value <= threshold if name.startswith("max_") else value >= threshold),
         }

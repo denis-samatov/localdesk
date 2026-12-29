@@ -45,7 +45,11 @@ def fields(raw: dict, allowed: set[str], required: set[str] = frozenset()) -> No
 
 
 def number(value, name, low=0, high=1) -> float:
-    if isinstance(value, bool) or not isinstance(value, (int, float)) or not math.isfinite(value):
+    if (
+        isinstance(value, bool)
+        or not isinstance(value, (int, float))
+        or (isinstance(value, float) and not math.isfinite(value))
+    ):
         raise ValueError(f"{name} must be a finite number")
     if not low <= value <= high:
         raise ValueError(f"{name} must be between {low} and {high}")

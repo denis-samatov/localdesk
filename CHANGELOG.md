@@ -6,6 +6,14 @@ All notable changes to this project are documented here. The format follows
 
 ## Unreleased
 
+## [0.3.2] - 2026-12-29
+
+### Fixed
+- Reject invalid probability metrics for all five model quality gates. Boolean,
+  non-numeric, non-finite and out-of-range values cannot qualify a model.
+  Oversized integers no longer cause an overflow during metric or threshold
+  validation.
+
 ### Added
 - A frozen local CPU/public-data operational pilot and replay harness: actual
   authenticated HTTP, bounded load, restart, backup/restore, fail-closed corrupt
